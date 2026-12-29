@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Réserver - Adame Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { margin: 0; font-family: sans-serif; text-align: center; background: #fbe9d0; }
+    nav { background: #222; padding: 15px; }
+    nav a { color: white; margin: 0 8px; text-decoration: none; }
+    form { display: flex; flex-direction: column; gap: 10px; max-width: 320px; margin: auto; padding: 15px; }
+    input, button { padding: 12px; font-size: 16px; }
+    button { background: #222; color: white; border: 0; }
+  </style>
+</head>
+<body>
+  <nav><a href="index.html">Accueil</a><a href="menu.html">Menu</a><a href="reservation.html">Réserver</a></nav>
+  <h1>Réserver une table</h1>
+  <form id="f">
+    <input id="nom" placeholder="Votre nom" required>
+    <input id="date" type="date" required>
+    <input id="heure" type="time" required>
+    <input id="pers" type="number" min="1" placeholder="Nombre de personnes" required>
+    <button>Envoyer sur WhatsApp</button>
+  </form>
+  <script>
+    const numero = "25377058794"; // votre numéro WhatsApp
+    f.onsubmit = e => {
+      e.preventDefault();
+      const msg = `Bonjour, je suis ${nom.value}. Je réserve pour ${pers.value} personne(s) le ${date.value} à ${heure.value}.`;
+      location.href = `https://wa.me/${numero}?text=${encodeURIComponent(msg)}`;
+    };
+  </script>
+</body>
+</html>

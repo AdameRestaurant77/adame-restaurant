@@ -1,0 +1,10 @@
+
+
+body { background: #fff8ef; color: #2b1d14; line-height: 1.5; }
+nav { background: #8b1e1e; position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: center; }
+nav a { font-weight: bold; }
+header { background: linear-gradient(135deg, #f6c453, #f28c38); }
+h1 { color: #8b1e1e; }
+article, section, form { box-shadow: 0 3px 10px #0002; border-radius: 12px; }
+button, section a { background: #8b1e1e; border-radius: 8px; }
+input { border: 1px solid #ccc; border-radius: 8px; }
